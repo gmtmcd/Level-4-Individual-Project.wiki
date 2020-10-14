@@ -18,3 +18,9 @@
 
 
 [Home]: /home
+[Project Statement]: /Project_Statement
+
+[Meeting 0]: /Meeting_0
+
+[Mindmap]: /Mindmap
+[Language Research]: /Language_Research
