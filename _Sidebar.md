@@ -18,7 +18,7 @@
 
 
 [Home]: /home
-[Project Statement]: /Project_Statement
+[Project Statement]: https://github.com/gmtmcd/Level-4-Individual-Project/Project_Statement.wiki.git
 
 [Meeting 0]: /Meeting_0
 
