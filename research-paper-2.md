@@ -2,7 +2,7 @@
 ## M.Barr 
 ## Paper Summary
 
-* Need to find a link to this paper so that it can be added to Zotero reference holder
+Need to find a link to this paper so that it can be added to Zotero reference holder
 
 ### Notes from review
 * Way of identifying and quantifying the skills students learn during education that aren't necessarily to do with their degree
