@@ -4,7 +4,7 @@
 
 **Meeting Minutes**
 - [[Meeting 0 - 06/10/20| meeting-0]]
-- [[Meeting 1 - 15/10/20| meeting-0]]
+- [[Meeting 1 - 15/10/20| meeting-1]]
 
 **Requirements**
 
