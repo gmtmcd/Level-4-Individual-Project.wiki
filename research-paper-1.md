@@ -1,14 +1,14 @@
-# Development and Evaluation of an Asessment Tool for Self-Reflection
-# V. Thurner, S. Hammer, S. Ottinger, M. Waldleitner
-# Summary
+# Development and Evaluation of an Assessment Tool for Self-Reflection
+## V. Thurner, S. Hammer, S. Ottinger, M. Waldleitner
+## Paper Summary
 
 ## Notes from reading paper
 * Self-reflection is a useful tool for being able to manage and direct one's time and learning
 * It is a skill that not many students have or are able to do well
 * This paper was focussed on creating a tool that measured self-reflection and how well this tool measures it reliably, however, for my own notes and future work I focussed on the aspect of the paper that discussed classifications of self-reflection
-* Reflection requires in-depth thought about how you are feeling, and what you did and didnt do and what the result of these were
+* Reflection requires in-depth thought about how you are feeling, and what you did and didn't do and what the result of these were
 * This paper also notes that, especially in technical courses, these reflection skills are rarely focussed on and the course will mainly just teach technical skills, with a little communication through presentation skills
-* Skills such as self-esteem, reliability, resiliance and reflection are something that is overlooked
+* Skills such as self-esteem, reliability, resilience and reflection are something that is overlooked
 * "More than 80 years ago, Dewey described reflection as a cognitive process with which a person addresses their notions and opinions and their possible consequences"
 * The Self-reflection and insight scale (SRIS) checks whether a person is actually reflecting and how well they are reflecting
     - RESEARCH THIS FURTHER
@@ -24,5 +24,5 @@
 * This paper notes that documenting these reflective practices is critical in creating concise reflections and conclusions
 * It allows for the ability to build on these reflections and carry them forward into different experiences, people are more likely to commit to resolutions that were made during the reflection
 * Documenting findings itself is a highly useful skill that is developed by noting down these reflections
-* THe experiement carried out involved using 47 statements (27 addressing core skills of self-reflection, 20 addressing skills and attitudes) and participants were to reflect on these statements and rate them from "entirely", "to a large extent", "half and half", "a little", to "not at all"
+* The experiment carried out involved using 47 statements (27 addressing core skills of self-reflection, 20 addressing skills and attitudes) and participants were to reflect on these statements and rate them from "entirely", "to a large extent", "half and half", "a little", to "not at all"
 * *These tables of statements may be useful in question directing in the future*
