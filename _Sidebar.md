@@ -15,7 +15,3 @@
 **Design**
 
 **Notes for dissertation**
-
-
-[Mindmap]: /Mindmap
-[Language Research]: /Language_Research
