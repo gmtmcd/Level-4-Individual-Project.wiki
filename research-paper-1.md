@@ -2,7 +2,7 @@
 ## V. Thurner, S. Hammer, S. Ottinger, M. Waldleitner
 ## Paper Summary
 
-## Notes from reading paper
+### Notes from reading paper
 * Self-reflection is a useful tool for being able to manage and direct one's time and learning
 * It is a skill that not many students have or are able to do well
 * This paper was focussed on creating a tool that measured self-reflection and how well this tool measures it reliably, however, for my own notes and future work I focussed on the aspect of the paper that discussed classifications of self-reflection
