@@ -16,7 +16,7 @@
 - [[ Teaching computing soft skills: An experiential approach | research-paper-3]]
 - [[ Contextualising and integrating into the curriculum the learning and teaching of work-ready professional graduate attributes | research-paper-4]]
 - [[ Industry Expectations of Soft Skills in IT Graduates | research-paper-5]]
-
+- [[ Developing Tools to Encourage Reflection in First Year Student Blogs | research-paper-6]]
 - [[Development and Evaluation of an Assessment Tool for Self-Reflection | research-paper-1]]
 
 
