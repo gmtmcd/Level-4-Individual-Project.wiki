@@ -3,7 +3,8 @@
 - [[Project Statement | project-statement]]
 
 **Meeting Minutes**
-- [[Meeting 0 - 06/10/20| meeting-0]] - 06/10/20
+- [[Meeting 0 - 06/10/20| meeting-0]]
+- [[Meeting 1 - 15/10/20| meeting-0]]
 
 **Requirements**
 
