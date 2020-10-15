@@ -2,7 +2,7 @@
 ## A. Litchfield, J. Frawley, S. Nettleton
 ## Paper Summary
 
-## Notes from reading paper
+### Notes from reading paper
 * Every employer wants graduates with the necessary skills for employment
 * This paper identifies 11 key work-ready skills
 * There are several reports that believe it is the university's responsibility to train graduates to have these skills that increase their employability
