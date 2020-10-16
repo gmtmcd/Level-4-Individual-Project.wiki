@@ -38,9 +38,9 @@ Good - will give a good source to cite in the dissertation of why I am following
 ## Level 2 Review
 
 ### Summary
-*Context*: Read as a recommendation, what I have learned is as stated above
-*Problem*: The difficulty of learning graduate attributes and how video games could be used to help develop them
-*Contribution*: Showed how games can be used to develop graduate attributes
+*Context*: Read as a recommendation, what I have learned is as stated above  
+*Problem*: The difficulty of learning graduate attributes and how video games could be used to help develop them  
+*Contribution*: Showed how games can be used to develop graduate attributes  
 *Related work*: 
 * Communicative Adaptability Scale (CAS)
 * I-Adapt scale
