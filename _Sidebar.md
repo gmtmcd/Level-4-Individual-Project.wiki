@@ -25,5 +25,8 @@
 
 
 **Design**
+- [[User Personas | user-personas]]
+- [[User Stories | user-stories]]
+- [[User Scenarios | user-scenarios]]
 
 **Notes for dissertation**
