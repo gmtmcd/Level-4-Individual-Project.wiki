@@ -22,6 +22,7 @@
 - [[ Industry Expectations of Soft Skills in IT Graduates | research-paper-5]]
 - [[ Developing Tools to Encourage Reflection in First Year Student Blogs | research-paper-6]]
 - [[Development and Evaluation of an Assessment Tool for Self-Reflection | research-paper-1]]
+- [[Reflective practicum in higher education | research-paper-7]]
 
 
 **Design**
