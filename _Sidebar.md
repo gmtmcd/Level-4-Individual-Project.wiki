@@ -1,15 +1,25 @@
-**General**
-- [[Home | ]]
+**General/Important notes**
+- [[Home | home]]
 - [[Project Statement | project-statement]]
 - [[Timeline | timeline]]
-- [[ Ethics | ethics]]
+- [[Ethics | ethics]]
 - [[Research questions | research-questions]]
+- [[Ideas | ideas]]
+- [[Survey questions | survey-questions]]
+- [[RMT Lit Review | rmt-lit-review]]
+- [[Full Lit Review | full-lit-review]]
 
 **Meeting Minutes**
-- [[Meeting 0 - 06/10/20| meeting-0]]
-- [[Meeting 1 - 15/10/20| meeting-1]]
+- [[Meeting 0 - 06/10/20 | meeting-0]]
+- [[Meeting 1 - 15/10/20 | meeting-1]]
 
 **Requirements**
+
+**Design**
+- [[User Personas | user-personas]]
+- [[User Stories | user-stories]]
+- [[User Scenarios | user-scenarios]]
+- [[Line of Questions | line-of-questions]]
 
 **Research**
 - [[Mindmap | mindmap]]
@@ -28,12 +38,5 @@
 - [[ Developing Tools to Encourage Reflection in First Year Student Blogs | research-paper-6]]
 - [[Development and Evaluation of an Assessment Tool for Self-Reflection | research-paper-1]]
 - [[Reflective practicum in higher education | research-paper-7]]
-
-
-**Design**
-- [[User Personas | user-personas]]
-- [[User Stories | user-stories]]
-- [[User Scenarios | user-scenarios]]
-- [[Line of Questions | line-of-questions]]
 
 **Notes for dissertation**
