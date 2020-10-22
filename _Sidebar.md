@@ -5,7 +5,8 @@
 - [[Ethics | ethics]]
 - [[Research questions | research-questions]]
 - [[Ideas | ideas]]
-- [[Survey questions | survey-questions]]
+- [[Survey (general) questions | survey-general-questions]]
+- [[CBT framed questions | cbt-questions]]
 - [[RMT Lit Review | rmt-lit-review]]
 - [[Full Lit Review | full-lit-review]]
 
