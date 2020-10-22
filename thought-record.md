@@ -1,0 +1,1 @@
+[Example worksheet for a thought record](https://www.therapistaid.com/worksheets/thought-record.pdf)
