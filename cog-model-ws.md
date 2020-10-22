@@ -1,0 +1,1 @@
+[Link to cognitive model worksheet and practice exerciese](https://www.therapistaid.com/worksheets/cbt-practice-exercises.pdf)
