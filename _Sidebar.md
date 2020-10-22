@@ -13,21 +13,19 @@
 - [[Meeting 0 - 06/10/20 | meeting-0]]
 - [[Meeting 1 - 15/10/20 | meeting-1]]
 
-**Requirements**
-
 **Design**
 - [[User Personas | user-personas]]
 - [[User Stories | user-stories]]
 - [[User Scenarios | user-scenarios]]
 - [[Line of Questions | line-of-questions]]
 
-**Research**
+**General Research**
 - [[Mindmap | mindmap]]
 - [[Language Research | language-research]]
 - [[How To Do Literature Review | how-to-lit-review]]
-- [[Possible Q's Route - CBT Therapy | cbt-research]]
 
 **CBT Research**
+- [[Possible Q's Route - CBT Therapy | cbt-research]]
 - [[Potential tool sheet| cbt-tool-1]]
 - [[Psychoeducation | psychoeducation]]
 
@@ -39,5 +37,7 @@
 - [[ Developing Tools to Encourage Reflection in First Year Student Blogs | research-paper-6]]
 - [[Development and Evaluation of an Assessment Tool for Self-Reflection | research-paper-1]]
 - [[Reflective practicum in higher education | research-paper-7]]
+
+**Requirements**
 
 **Notes for dissertation**
