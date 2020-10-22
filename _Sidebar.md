@@ -30,6 +30,7 @@
 - [[Psychoeducation | psychoeducation]]
 - [[Cognitive model worksheet | cog-model-ws]]
 - [[Core beliefs worksheet | core-belief-ws]]
+- [[Thought record worksheet | thought-record]]
 
 **Literature Review Research**
 - [[ Graduate Skills and Game-Based Learning - Using video games for employability in Higher Education | research-paper-2]]
