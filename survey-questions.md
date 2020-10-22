@@ -2,25 +2,26 @@
 
 ## Survey to get insight into what people already know  
 1. Have you heard of the term "graduate attributes" before?
-    - Yes
-    - No
-2. If yes, what do you think they are?
+    - y/n
+2. If yes, can you name some?
     - Text
 
 *After this question i could maybe go to a new page and tell people what they are?*
 
 3. Are you aware of the importance of these skills in the workplace?
-    - Yes
-    - No
+    - y/n
 4. Would you be interested in learning and developing these skills?
-    - Yes
-    - No
+    - y/n
 5. Are you aware of the skills you are using in your daily activities that may help you in the workplace?
-    - Yes
-    - No
+    - y/n
 6. If you were asked to have an interview for your current/future job today, would you be confident in listing the graduate skills you have and when you have used them?
-    - Yes
-    - No
-7. Do you have experience reflecting on your real-life activities?
-   - Yes
-   - No
+    - y/n
+7. At an interview, do you think you will be assessed on these types of skills?
+    - y/n
+8. Do you have experience reflecting on your real-life activities?
+    - y/n
+9. Would you use an app to aid self-reflection on these attributes?
+    - y/n
+10. Do you find it difficult to sustain self-reflection and evaluate your own emotional responses to situations?
+    - y/n
+
