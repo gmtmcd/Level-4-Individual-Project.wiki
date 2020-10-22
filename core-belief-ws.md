@@ -1,0 +1,1 @@
+[Link to core belief worksheet and practice exercise](https://www.therapistaid.com/worksheets/core-beliefs.pdf)
