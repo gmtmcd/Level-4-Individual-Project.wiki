@@ -28,6 +28,7 @@
 - [[Possible Q's Route - CBT Therapy | cbt-research]]
 - [[Potential tool sheet| cbt-tool-1]]
 - [[Psychoeducation | psychoeducation]]
+- [[Cognitive restructuring | cog-restructure]]
 - [[Cognitive model worksheet | cog-model-ws]]
 - [[Core beliefs worksheet | core-belief-ws]]
 - [[Thought record worksheet | thought-record]]
