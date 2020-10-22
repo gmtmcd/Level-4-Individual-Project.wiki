@@ -24,7 +24,7 @@
 
 * Is the timeline suitable?
    - Yes
-   - Maybe make checking the ethics checklist a higher priority and check that that checklist is enough for a paper to get published as there is a possibility of publish :)
+   - Maybe make checking the ethics checklist a higher priority and check that that checklist is enough for a paper to get published as there is a possibility of publish
 
 * Is plan for next week suitable?
     - Yes
