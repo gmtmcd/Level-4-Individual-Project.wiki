@@ -28,6 +28,8 @@
 - [[Possible Q's Route - CBT Therapy | cbt-research]]
 - [[Potential tool sheet| cbt-tool-1]]
 - [[Psychoeducation | psychoeducation]]
+- [[Cognitive model worksheet | cog-model-ws]]
+- [[Core beliefs worksheet | core-belief-ws]]
 
 **Literature Review Research**
 - [[ Graduate Skills and Game-Based Learning - Using video games for employability in Higher Education | research-paper-2]]
