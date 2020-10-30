@@ -15,6 +15,7 @@
 - [[Meeting 0 - 06/10/20 | meeting-0]]
 - [[Meeting 1 - 15/10/20 | meeting-1]]
 - [[Meeting 2 - 23/10/20 | meeting-2]]
+- [[Meeting 3 - 30/10/20 | meeting-3]]
 
 **Design**
 - [[User Personas | user-personas]]
