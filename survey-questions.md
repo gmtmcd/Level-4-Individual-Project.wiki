@@ -9,12 +9,12 @@
 *After this question i could maybe go to a new page and tell people what they are?*
 
 3. Are you aware of the importance of these skills in the workplace?  
-[AMENDED] Have you been explained the importance of these skills in the workplace?
+***[AMENDED]*** Have you been explained the importance of these skills in the workplace?
     - y/n
 4. Would you be interested in learning and developing these skills?
     - y/n
 5. Are you aware of the skills you are using in your daily activities that may help you in the workplace?  
-[AMENDED] Do you think about the skills you are using in your daily activities that may help you in the workplace? 
+***[AMENDED]*** Do you think about the skills you are using in your daily activities that may help you in the workplace? 
     - y/n
 6. If you were asked to have an interview for your current/future job today, would you be confident in listing the graduate skills you have and when you have used them?
     - y/n
