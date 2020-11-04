@@ -3,7 +3,7 @@
 ## These questions are based off of common interview questions that ask people to reflect on previous experience and skills
 
 * Describe an achievement you are proud of
-* Describe a time you showed good professionalism
+* Describe a time you showed professionalism
 * Describe a time you handled a team conflict
 * Describe a time where you had to use your ethical skills
 * What skills are your strengths?
