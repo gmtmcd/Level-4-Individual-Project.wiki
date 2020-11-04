@@ -4,12 +4,10 @@
 
 * Describe an achievement you are proud of
 * Describe a time you showed professionalism
-* Describe a time you handled a team conflict
 * Describe a time where you had to use your ethical skills
-* What skills are your strengths?
-* What skills are your weaknesses?
-* Where are areas you can improve?
-* Describe a time when you made a mistake?
+* What skills are your strongest?
+* What areas can you improve in?
+* Describe a time when you made a mistake
 * How would you handle a team conflict?
 
 
