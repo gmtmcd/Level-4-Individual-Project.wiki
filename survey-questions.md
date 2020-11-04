@@ -21,8 +21,8 @@
 7. At an interview, do you think you will be assessed on these types of skills?
     - y/n
 8. Do you have experience reflecting on your real-life activities?
-    - y/n  
-[***QUESTION REMOVED***]9. Would you use an app to aid self-reflection on these attributes?
+    - y/n
+9. [***QUESTION REMOVED***]Would you use an app to aid self-reflection on these attributes?
     - y/n
 10. Do you find it difficult to sustain self-reflection and evaluate your own emotional responses to situations?
     - y/n
