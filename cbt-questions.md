@@ -1,6 +1,6 @@
 # App questions ideas
 
-(The potential opposition for these questions could be
+(The potential opposition for these questions could be job interview questions)
 
 1. User will first select the graduate attribute that is applicable (drop down menu?)
 2. The user will then fill in the concrete experience - the situation
