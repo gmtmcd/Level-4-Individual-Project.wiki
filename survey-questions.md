@@ -9,7 +9,7 @@
 *After this question i could maybe go to a new page and tell people what they are?*
 
 3. Are you aware of the importance of these skills in the workplace?  
-***[AMENDED]*** Have you been explained the importance of these skills in the workplace?
+***[AMENDED]***Has the importance of these skills in the workplace been explained to you?
     - y/n
 4. Would you be interested in learning and developing these skills?
     - y/n
