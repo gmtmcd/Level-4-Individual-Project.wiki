@@ -35,7 +35,13 @@ Semester 2
 
 **Design Surveys**
 - [[Ethics | ethics]]
-- [[Survey (general) questions | survey-questions]]
+- [[Survey (general attribute knowledge) questions | survey-questions]]
+- [[Survey (general) intro script | survey-intro]]
+- [[Survey (general) debrief script | survey-debrief]]
+- [[AB Testing survey | ab-test-questions]]
+- [[AB test intro script | ab-intro]]
+- [[AB test debrief script for CBT | ab-cbt-debrief]]
+- [[AB test debrief script for non-CBT | ab-non-cbt-debrief]]
 - [[CBT framed questions | cbt-questions]]
 - [[Non-CBT questions | non-cbt-questions]]
 
