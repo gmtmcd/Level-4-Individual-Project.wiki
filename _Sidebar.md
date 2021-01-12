@@ -2,17 +2,11 @@
 - [[Home | home]]
 - [[Project Statement | project-statement]]
 - [[Timeline | timeline]]
-- [[Ethics | ethics]]
 - [[Research questions | research-questions]]
 - [[Ideas | ideas]]
-- [[Survey (general) questions | survey-questions]]
-- [[CBT framed questions | cbt-questions]]
-- [[Non-CBT questions | non-cbt-questions]]
-- [[RMT Lit Review | rmt-lit-review]]
-- [[Full Lit Review | full-lit-review]]
-- [[Final List of Skills | skills-list]]
 
 **Meeting Minutes**
+Semester 1
 - [[Meeting 0 - 06/10/20 | meeting-0]]
 - [[Meeting 1 - 15/10/20 | meeting-1]]
 - [[Meeting 2 - 23/10/20 | meeting-2]]
@@ -23,12 +17,25 @@
 - [[Meeting 7 - 26/11/20 | meeting-7]]
 - [[Meeting 8 - 3/12/20 | meeting 8]]
 - [[Meeting 9 - 14/12/20 | meeting-9]]
+Semester 2
+-
+
+**Lit Review**
+- [[RMT Lit Review | rmt-lit-review]]
+- [[Full Lit Review | full-lit-review]]
 
 **Design**
 - [[User Personas | user-personas]]
 - [[User Stories | user-stories]]
 - [[User Scenarios | user-scenarios]]
 - [[Line of Questions | line-of-questions]]
+- [[Final List of Skills | skills-list]]
+
+**Design Surveys**
+- [[Ethics | ethics]]
+- [[Survey (general) questions | survey-questions]]
+- [[CBT framed questions | cbt-questions]]
+- [[Non-CBT questions | non-cbt-questions]]
 
 **General Research**
 - [[Mindmap | mindmap]]
