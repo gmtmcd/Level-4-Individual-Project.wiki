@@ -32,6 +32,7 @@ Semester 2
 - [[User Stories | user-stories]]
 - [[User Scenarios | user-scenarios]]
 - [[Final List of Skills | skills-list]]
+- [[Wireframes | wireframes]]
 
 **Design Surveys**
 - [[Ethics | ethics]]
