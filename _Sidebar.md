@@ -30,7 +30,6 @@ Semester 2
 - [[User Personas | user-personas]]
 - [[User Stories | user-stories]]
 - [[User Scenarios | user-scenarios]]
-- [[Line of Questions | line-of-questions]]
 - [[Final List of Skills | skills-list]]
 
 **Design Surveys**
