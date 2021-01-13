@@ -48,11 +48,6 @@ Semester 2
 - [[CBT framed questions | cbt-questions]]
 - [[Non-CBT questions | non-cbt-questions]]
 
-**Survey result Analysis**
-- [[General survey results | general-survey-results]]
-- [[AB CBT survey results | ab-cbt-survey-results]]
-- [[AB NonCBT survey results | ab-noncbt-survey-results]]
-
 **General Research**
 - [[Mindmap | mindmap]]
 - [[Language Research | language-research]]
