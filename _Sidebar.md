@@ -5,9 +5,9 @@
 - [[Research questions | research-questions]]
 - [[Ideas | ideas]]
 - [[Status Report | status-report]]
+- [[Final Presentation | final-presentation]]
 
-**Meeting Minutes**
-  
+**Meeting Minutes**  
 Semester 1
 - [[Meeting 0 - 06/10/20 | meeting-0]]
 - [[Meeting 1 - 15/10/20 | meeting-1]]
@@ -33,6 +33,7 @@ Semester 2
 - [[User Scenarios | user-scenarios]]
 - [[Final List of Skills | skills-list]]
 - [[Wireframes | wireframes]]
+- [[MoSCoW | moscow]]
 
 **Design Surveys**
 - [[Ethics | ethics]]
@@ -73,6 +74,7 @@ Semester 2
 
 **Implementation**
 - [[ About testing | about-testing]]
+- [[ Problems encountered during implementation | implementation-problems]]
 
 **Evaluation**
 - [[Task Sheet | task-sheet]]
