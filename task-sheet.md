@@ -18,4 +18,4 @@
 13. Read the About GradReflect page
 14. Turn on notifications and close the app to wait for the incoming notification
 15. Return to the app
-16. Change the them of the app and navigate to anywhere in the app to view the changes to the interface
+16. Change the theme of the app and navigate to anywhere in the app to view the changes to the interface
