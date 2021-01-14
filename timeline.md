@@ -26,14 +26,14 @@ Week-by-week plan for the whole project. Update this as you go along.
 
 ## Spring Semester
 
-* **Week 13** Start work on evaluation, user evaluation
-* **Week 14** Evaluation work, prep the disseration and gather notes and materials
-* **Week 15** Dissertation
-* **Week 16** Dissertation
-* **Week 17** Dissertation
-* **Week 19** Dissertation - first full draft?
-* **Week 20** Improve dissertation
-* **Week 21** Improve dissertation
-* **Week 22** Final unpolished dissertation draft, proof reads
-* **Week 23 [TERM ENDS]** Prep all submittable material, create presentation
-* **Week 24** Dissertation submission deadline and presentations.
+* **Week 13** Start work on evaluation, user evaluation [week starting the 11th jab]
+* **Week 14** Evaluation work, prep the disseration and gather notes and materials [week starting 18th jan]
+* **Week 15** Dissertation [week starting 25th jan]
+* **Week 16** Dissertation [week starting 1st feb]
+* **Week 17** Dissertation [ week starting 8th feb]
+* **Week 19** Dissertation - first full draft? [week starting 15th feb]
+* **Week 20** Improve dissertation [week starting 22nd feb]
+* **Week 21** Improve dissertation [week starting 1st mar]
+* **Week 22** Final unpolished dissertation draft, proof reads [week starting 8th mar]
+* **Week 23 [TERM ENDS]** Prep all submittable material, create presentation [week starting 15th mar]
+* **Week 24** Dissertation submission deadline and presentations. [week starting 22nd mar] [due on 26th]
