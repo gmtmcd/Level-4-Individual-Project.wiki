@@ -78,6 +78,10 @@ Semester 2
 
 **Evaluation**
 - [[Task Sheet | task-sheet]]
+- [[My consent form (for eval) | consent-form-eval]]
+- [[Post tasks usability survey questions | usability-survey-qs]]
+- [[Eval intro script | eval-intro-script]]
+- [[Eval debrief script | eval-debrief-script]]
 
 **Notes for dissertation**
 - [[Plan | diss-plan]]
