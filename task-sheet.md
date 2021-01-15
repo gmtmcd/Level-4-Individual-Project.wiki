@@ -10,7 +10,7 @@
 5. Return to the notes section and delete the note you created a moment ago
 6. Navigate to the recordings section
 7. Name and create a recording
-8. Dont name and create a note
+8. Try to create a note with no name
 9. Delete one of the notes you created
 10. Playback your notes
 11. Navigate to the settings page
