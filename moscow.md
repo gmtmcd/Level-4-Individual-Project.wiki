@@ -12,6 +12,7 @@
 * Have Helper buttons for each question to tell the user how to answer the question
 * Be able to name a note
 * Be able to make BOTH text and audio form notes
+* Display information about each of the skills
 
 ## Could Have
 * Implement Cognitive Behavioural Therapy techniques to aid the reflection
