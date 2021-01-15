@@ -1,7 +1,7 @@
 # MoSCoW
 
 ## Must Have
-* Allows for capturing of reflections in either text form or audio form
+* Allows for capturing of reflections in either text form OR audio form
 * Can make a note of how and when they exercised a skill 
 * Must have reminders
 * Be able to delete notes/audios
@@ -11,8 +11,7 @@
 * Can categorise the skill for each note
 * Have Helper buttons for each question to tell the user how to answer the question
 * Be able to name a note
-* Be able to make both text and audio form notes
-* Be able to name notes
+* Be able to make BOTH text and audio form notes
 
 ## Could Have
 * Implement Cognitive Behavioural Therapy techniques to aid the reflection
