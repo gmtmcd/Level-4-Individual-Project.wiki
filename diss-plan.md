@@ -42,7 +42,7 @@
 * What did you do to implement this idea, and what technical achievements did you make?
 * You can't talk about everything. Cover the high level first, then cover important, relevant or impressive details.
 
-**Evaluation (about 4 pages) **:
+**Evaluation (about 4 pages)**:
 * How good is your solution?
 * Ask specific questions that address the general problem and answer them with evidence. Be fair and be scientific.
 * Compare it to other solutions for capturing reflections
