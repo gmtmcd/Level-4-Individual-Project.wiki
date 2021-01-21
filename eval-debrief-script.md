@@ -4,6 +4,8 @@ However, I was particularly looking to see if the reflection was simple to compl
 
 Do you have any comments or questions about the experiment?
 
+I am now going to send you the link to the survey form to answer some questions on your experience.
+
 Please take a note of my email address, and please let me know if you have any further questions about this experiment.
 
 Gemma McDonald 
