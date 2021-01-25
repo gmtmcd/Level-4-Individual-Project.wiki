@@ -37,6 +37,8 @@
 ### **Design**:
 * How is this problem to be approached, without reference to specific implementation details.
 * Design should cover the abstract design in such a way that someone else might be able to do what you did, but with a different language or library or tool.
+* Discuss the stuff from unit 3 and elsewhere of Mobile HCI - Interaction design, talk about the process of design, ie the design funnel, app definition statement, all the different design steps and diagrams
+* 
 
 ### **Implementations**:
 * What did you do to implement this idea, and what technical achievements did you make?
@@ -62,6 +64,8 @@
     - If i had more time on the project what i could further accomplish
     - Eg : could have further done tests to see whether over time users felt that they had improved on their skills, are they more aware of their skills etc
     - Eg : ways i could have made the app more useful, summarise the ways from the eval summaries that i could have made the app itself better
+* Could use a tab bar instead of the page navigation
+* Could use a floating '+' button instead to make a new note/recording
 * **Personal reflections**
     - Why did i choose swift
     - What did i learn by using swift that will help me in the future
