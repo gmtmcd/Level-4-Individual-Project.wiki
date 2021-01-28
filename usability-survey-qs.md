@@ -5,8 +5,8 @@
 Comments on the above question. 
 2. The app's wording was easy to understand. I didn't need to look up any terminology, as all expert language was explained well.  
 Comments on the above question. 
-3. I never got stuck and felt frustrated doing a certain action and always knew how to back out of an action. I always felt in control of the system. 
- Comments on the above question. 
+3. I never got stuck and felt frustrated doing a certain action and always knew how to back out of an action. I always felt in control of the system.  
+Comments on the above question. 
 4. The app was consistent. I found it easy to use, and the layout was similar to apps I have used before.  
 Comments on the above question. 
 5. I did not spot any errors or problems in the app. Any error messages were easy to understand and helped me correct my mistake.  
