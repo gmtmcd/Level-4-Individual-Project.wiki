@@ -14,6 +14,7 @@
 * Motivate first, then state the general problem clearly.
 * Give some general definitions of grad attributes
 * Or just state the skills used in the workplace and how employers want them etc
+* In what way are they not being used to their full potential and then what is the research gap i am going to be filling
 * give some general definitions of CBT
 * These should be somewhat short and general descriptions of the important aspects of the project, the detail will be in background
 * Maybe use the short descriptions used in RMT lit review
