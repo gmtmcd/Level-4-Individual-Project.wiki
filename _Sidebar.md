@@ -84,6 +84,7 @@ Semester 2
 - [[Post tasks usability survey questions | usability-survey-qs]]
 - [[Eval intro script | eval-intro-script]]
 - [[Eval debrief script | eval-debrief-script]]
+- [[Video summaries | video-summaries]]
 
 **Notes for dissertation**
 - [[Plan | diss-plan]]
