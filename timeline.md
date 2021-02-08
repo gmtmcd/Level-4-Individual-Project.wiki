@@ -31,9 +31,10 @@ Week-by-week plan for the whole project. Update this as you go along.
 * **Week 15** Dissertation _[week starting 25th jan]_
 * **Week 16** Dissertation _[week starting 1st feb]_
 * **Week 17** Dissertation _[ week starting 8th feb]_
-* **Week 19** Dissertation - first full draft? _[week starting 15th feb]_
+* **Week 19** Dissertation - first full draft? _[READING WEEK week starting 15th feb]_
 * **Week 20** Improve dissertation _[week starting 22nd feb]_
 * **Week 21** Improve dissertation _[week starting 1st mar]_
 * **Week 22** Final unpolished dissertation draft, proof reads _[week starting 8th mar]_
 * **Week 23 [TERM ENDS]** Prep all submittable material, create presentation _[week starting 15th mar]_
-* **Week 24** Dissertation submission deadline and presentations. _[week starting 22nd mar] [due on 26th]_
+* **Week 24** Dissertation submission deadline and presentations. _[week starting 22nd mar]_
+* **Week 25** Updated due week. _[week starting 29th Mar] [Due on the 2nd April]_
