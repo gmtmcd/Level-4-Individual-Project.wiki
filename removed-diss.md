@@ -122,3 +122,54 @@ If you are unsure about how to cite online sources, please see this guide: \url{
     If you include material from other sources without full and correct attribution, you are commiting plagiarism. The penalties for plagiarism are severe.
     Quote any included text and cite it correctly. Cite all images, figures, etc. clearly in the caption of the figure.
 \end{highlight_title}
+
+### from background
+\section{General plan}
+
+Maybe start by discussing graduate attributes and start with matthew barr paper. 
+THen discuss the benefits these skills have again but relate it to the research papers that have been 
+read, give examples of using these skills. Quote from people saying it is valuable.
+HERE IS WHERE THE RMT LIT REVIEW MAY COME IN
+\par 
+Then discuss in detail how these skills are developed and the research that supports this .
+Discuss other ways people have previously tried to introduce these skills and devlop them 
+\par 
+Start to go into detail about reflection itself and the research into it.
+Discuss the research that went into having students reflect and how it improved their skills. Discuss about
+how reflection generally just helps you learn and assimilate your skills. 
+Discuss the different levels of reflection that have been created.
+Discuss about how people need to be doing this reflection over a period of time to get the full benefits.
+\par 
+Start introducing CBT as a concept
+THen discuss how CBT benefits its users and what it involves
+What are the stages of CBT and how do people do it, start introducing the tools that people use.
+Then can mention how closely it links to the stages of relfection that users should carry out to 
+assimilate and develop their graduate attributes. 
+TRY TO SEE IF THIS HAS BEEN DONE BEFORE AND IF NOT CAN MENTION THAT IT HAS NOT BEEN DONE BEFORE. 
+\par 
+Other apps that are similar. So here start to discuss other applications that encourage reflection 
+what i learned fromt them.
+Include pics of the main page of all of them.
+Discuss the glasgow uni moodle one, the quarentine family video interview site that i researched,
+Reflectly app that uses Artificial Intelligence. How does it help? Them maybe start to discuss the pros and 
+cons of each one, did i take any inspiration from them. 
+\par 
+What are the best methods of interaction? Text or speech? Discuss the benefits to both, text is similar 
+to CBT, but then speech can be useful to as talking can sometimes make it easier to get words across. In
+CBT the participant would actually be using both techniques, they would have their journal but they 
+would also have their sessions with the therapist. Include that nature by having both. Ability to use speech If
+they cant in that moment to text but they have the option to convert it or just keep it. This will in itself
+develop the communication skills as over time by using recordings they are having to develop their method
+of getting across their ideas and getting more comfortable doing this. So with time the app could increase their
+skills in ways other than just reflection. Also creates confidence in their ability to discuss their 
+skills which will help them in future job interviews and potentially in the workplace as they will be more 
+comfortable voicing out loud their skills and could give them the confidence to be able to take on new tasks.
+Maybe discuss for a tiny bit about imposter sydrome being very prominent. Having a place where someone has to 
+reflect on what they are good at or be honest about what needs to be developed could be very important and
+help them overcome this. 
+\par 
+Potentially then start to discuss the benefits of seeing the statistics? Get insight into what you are 
+developing
+\par 
+Maybe a section on potential issues that may come up during the creation/use of the app that i will want to 
+overcome - novelty? 
