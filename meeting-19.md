@@ -8,4 +8,4 @@
 * Use the marking scheme to determine how much time to spend on each topic
 * Do a good bit about CBT
 * Research led project so that will need to be clear
-# Tuesday: 2:30pm
+# Next Meeting -  Tuesday: 2:30pm
