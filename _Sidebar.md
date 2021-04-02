@@ -36,7 +36,6 @@ Semester 2
 
 **Lit Review**
 - [[RMT Lit Review | rmt-lit-review]]
-- [[Full Lit Review | full-lit-review]]
 
 **Design**
 - [[User Personas | user-personas]]
