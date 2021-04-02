@@ -85,7 +85,6 @@ Semester 2
 
 **Implementation**
 - [[ About testing | about-testing]]
-- [[ Problems encountered during implementation | implementation-problems]]
 
 **Evaluation**
 - [[Task Sheet | task-sheet]]
