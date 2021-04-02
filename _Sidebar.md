@@ -4,7 +4,6 @@
 - [[Timeline | timeline]]
 - [[Research questions | research-questions]]
 - [[Ideas | ideas]]
-- [[Status Report | status-report]]
 - [[Final Presentation | final-presentation]]
 
 **Meeting Minutes**  
