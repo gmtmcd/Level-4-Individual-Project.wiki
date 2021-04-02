@@ -9,4 +9,5 @@ https://www.vadimbulavin.com/snapshot-testing-swiftui-views/
 
 
 # Currently an error with the nav bars giving a long error msg - a problem on apples side after research
+## Nav bars have been switch to the new un-deprecated version to prevent errors
 https://stackoverflow.com/questions/65316497/swiftui-navigationview-navigationbartitle-layoutconstraints-issue
