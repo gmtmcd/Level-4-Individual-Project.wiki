@@ -40,6 +40,7 @@ Semester 2
 - [[User Personas | user-personas]]
 - [[User Stories | user-stories]]
 - [[Final List of Skills | skills-list]]
+- [[Paper Prototypes | paper-prototypes]]
 - [[Wireframes | wireframes]]
 - [[MoSCoW | moscow]]
 
