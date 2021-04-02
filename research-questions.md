@@ -5,4 +5,4 @@
 3. Do graduates know employers value graduate skills?
 4. Are graduates familiar with the technique of self-analysis of these skills?
 5. Would graduates embrace an app to help them?
-6. Would the utilisation of CBT encourage self-reflection in a virtuous cycle?
+6. Does CBT benefit reflection in students about their graduate attributes?
