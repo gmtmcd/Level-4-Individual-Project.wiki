@@ -38,3 +38,4 @@ Week-by-week plan for the whole project. Update this as you go along.
 * **Week 23 [TERM ENDS]** Prep all submittable material, create presentation _[week starting 15th mar]_
 * **Week 24** Dissertation submission deadline and presentations. _[week starting 22nd mar]_
 * **Week 25** Updated due week. _[week starting 29th Mar] [Due on the 2nd April]_
+* **Week 26** Course-wide extension given, new due week. _[week starting 5th Apr] [Due on the 9th April]_
