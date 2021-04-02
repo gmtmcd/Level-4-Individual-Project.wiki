@@ -39,7 +39,6 @@ Semester 2
 **Design**
 - [[User Personas | user-personas]]
 - [[User Stories | user-stories]]
-- [[User Scenarios | user-scenarios]]
 - [[Final List of Skills | skills-list]]
 - [[Wireframes | wireframes]]
 - [[MoSCoW | moscow]]
