@@ -4,7 +4,6 @@
 - [[Timeline | timeline]]
 - [[Research questions | research-questions]]
 - [[Ideas | ideas]]
-- [[Final Presentation | final-presentation]]
 
 **Meeting Minutes**  
 Semester 1
